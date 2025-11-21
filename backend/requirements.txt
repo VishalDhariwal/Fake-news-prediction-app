@@ -1,8 +1,0 @@
-fastapi
-uvicorn
-torch
-open_clip_torch
-joblib
-numpy
-pillow
-python-multipart
